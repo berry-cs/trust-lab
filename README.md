@@ -6,7 +6,7 @@
 - Jackson Fickas, Honors Project
 - [Lily Watson](https://www.linkedin.com/in/lily-watson-07a444389/), Undergraduate Research Assistant
 - Holland West, Undergraduate Research Assistant
-- [Nadeem Abdul Hamid](https://cs.berry.edu/~nhamid), Associate Professor
+- [Nadeem Abdul Hamid](https://cs.berry.edu/~nhamid), Professor
 
 ### Former/Alumni
 - [Great Abhieyighan](https://www.linkedin.com/in/great-abhieyighan-5a02bb295/), Undergraduate Research Assistant
