@@ -3,15 +3,17 @@
 # People
 
 ### Current
+- Jackson Fickas, Honors Project
+- [Lily Watson](https://www.linkedin.com/in/lily-watson-07a444389/), Undergraduate Research Assistant
+- Holland West, Undergraduate Research Assistant
 - [Nadeem Abdul Hamid](https://cs.berry.edu/~nhamid), Associate Professor
-- Emily Bishop, Undergraduate Research Associate
-- [Savannah Laudicina](https://www.linkedin.com/in/savannah-laudicina-321b29297/), Undergraduate Research Associate
-- [Dawson Sherwood](https://www.linkedin.com/in/dawson-sherwood-82ab88338/), Undergraduate Research Assistant
 
 ### Former/Alumni
 - [Great Abhieyighan](https://www.linkedin.com/in/great-abhieyighan-5a02bb295/), Undergraduate Research Assistant
 - [Matthew Bowker](https://www.linkedin.com/in/matthew-bowker-283ab7221/), Undergraduate Research Assistant
 - [Jessica Herring](https://www.linkedin.com/in/jessica-g-herring/), Undergraduate Research Assistant
+- [Savannah Laudicina](https://www.linkedin.com/in/savannah-laudicina-321b29297/), Undergraduate Research Associate
+- [Dawson Sherwood](https://www.linkedin.com/in/dawson-sherwood-82ab88338/), Undergraduate Research Assistant
 - [Bernny Velasquez](https://www.linkedin.com/in/bernny-velasquez-062a86244/), Lead Undergraduate Research Associate
 - [Bella Vos](https://www.linkedin.com/in/vos323/), Undergraduate Research Assistant
 
